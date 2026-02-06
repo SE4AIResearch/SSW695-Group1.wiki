@@ -6,6 +6,8 @@
 * [UX Prototypes](../wiki/prototypes)
 
 ### Architecture
+
+* [Solution Overview] (
 * [Technology stack](../wiki/arch-tech-stack)
 * [Architecture Diagrams](../wiki/arch-diagrams)
 * [Automation](../wiki/automation)
