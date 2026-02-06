@@ -7,7 +7,7 @@
 
 ### Architecture
 
-* [Solution Overview] (https://github.com/SE4AIResearch/SSW695-Group1/wiki/Solution-Overview)
+* [Solution Overview](https://github.com/SE4AIResearch/SSW695-Group1/wiki/Solution-Overview)
 * [Technology stack](../wiki/arch-tech-stack)
 * [Architecture Diagrams](../wiki/arch-diagrams)
 * [Automation](../wiki/automation)
