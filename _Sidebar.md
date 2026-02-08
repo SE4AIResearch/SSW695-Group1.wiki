@@ -1,6 +1,6 @@
 ### Software Development Tycoon​
 * [Project Overview](../wiki)
-* [Project Board] (../wiki/projectboard)
+* [Project Board](https://github.com/orgs/SE4AIResearch/projects/3)
 ### Requirements
 * [Epics/Feature/Stories](../wiki/epics-features-stories)
 * [UX Prototypes](../wiki/prototypes)
