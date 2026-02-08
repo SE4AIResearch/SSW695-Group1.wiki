@@ -1,1 +1,3 @@
-in this section, describe at a high-level in writing the overall characteristics of your proposed solution.  E.g.  type of application, how it will be hosted, types of users.   Please provide a thorough description of the solution.   Include a description of why you have chosen this architecture approach, as opposed to some other approach. 
+1. Software Development Tycoon is a web-based, single-player simulation game that teaches decision-making in SDLC.
+2. Players act as 
+
