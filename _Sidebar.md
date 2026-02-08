@@ -1,6 +1,6 @@
 ### Software Development Tycoon​
 * [Project Overview](../wiki)
-* [Project Board] add link here to project board
+* [Project Board] (../wiki/projectboard)
 ### Requirements
 * [Epics/Feature/Stories](../wiki/epics-features-stories)
 * [UX Prototypes](../wiki/prototypes)
