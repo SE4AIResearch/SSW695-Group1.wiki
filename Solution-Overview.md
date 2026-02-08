@@ -29,5 +29,11 @@ HOSTING APPROACHES:
 2. Database for storing players' progress and analytics.
 3. Lightweight backend or serverless service for game logic, scoring, and progress storage.
 
+USER TYPES:
+
+1. Software engineering students.
+2. Early career professionals, newly joined interns, or junior developers.
+3. Instructors or trainers using the platform for teaching and demonstrating.
+
 
 
