@@ -1,6 +1,6 @@
-Welcome to the Software Development Tycoon​'s Wiki Page!
+# Welcome to the Software Development Tycoon​'s Wiki Page!
 
-# Project Overview
+### Project Overview
 << replace this with a high-level overview of this project >> 
 
 ### Project vision
