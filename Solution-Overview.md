@@ -18,16 +18,20 @@ KEY CHARACTERISTICS:
 
 APPLICATION TYPE:
 
-1. Web-based educational simulation platform
+1. Desktop-based and Web-based educational simulation platform
 2. Single-Player, decision-driven management simulator.
 3. Interactive dashboard style interface with sprint-based gameplay (Kanban board style interface?)
 4. Focus on the software engineering training process rather than coding.
 
 HOSTING APPROACHES:
 
+Web-Based:
 1. No installation required, provides easy classroom and remote access.
 2. Database for storing players' progress and analytics.
-3. Lightweight backend or serverless service for game logic, scoring, and progress storage.
+
+Desktop-Based:
+1. Download game binaries.
+2. Run .exe file and play!
 
 USER TYPES:
 
