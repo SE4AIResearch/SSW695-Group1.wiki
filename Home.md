@@ -1,30 +1,26 @@
 # Welcome to the Software Development Tycoon​'s Wiki Page!
 
 ### Project Overview
-The Software Development Tycoon is a simulation game designed to show software engineering and project management concepts through an interactive decision-making game. The player assumes the role of a software project manager responsible for guiding a software project through a series of development sprints while managing constraints such as time, budget, team workload, and software quality.
+1. Software projects often fail due to weak planning, poor management, resource misallocation, misapplied methodologies, and ineffective decision-making across the SDLC.
+2. Students and early-career professionals lack hands-on experience applying project management concepts to real-world scenarios.
+3. Software Development Tycoon is a simulation-based learning game that provides practical, experiential project management training.
+4. Players make strategic decisions involving time, cost, scope, quality, risk, and team coordination in a realistic project environment.
+5. The goal is to bridge the gap between theory and practice by improving SDLC understanding, decision-making, and project leadership readiness.
 
-Rather than focus on code implementation, this project emphasizes planning, coordination and tradeoff analysis. The system models the Software Development Life Cycle (SDLC) by allowing the player to make decisions related to requirements, design, implementation priorities, testing, documentation, and technical debt.
 
-The simulator provides feedback on the consequences of the decisions made, allowing the user to explore how different strategies and methodologies influence project outcomes. The game is intended to be supplemental to traditional software engineering education by offering a safe, interactive environment for students.
-
-### Project vision
-The vision of the Software Engineering Tycoon game is to help bridge the gap between software engineering theory and real-world experience. This project aims to make concepts like SDLC phases, Agile practices, workload management and maintenance tradeoffs tangible by placing them in a simulation where decisions have visible and cumulative effects.
-The simulator envisions a learning experience for students where they:
-* Understand how SDLC phases interact
-* Experience the impact of requirement changes, bugs, and resource constraints
-* Learn that quality, documentation, and maintainability are outcomes of consistent decisions.
-
-By placing the player in a managerial role, the game encourages risk assessment and long-term planning, which are essential skills in softwar engineering.
+### Learning Goals/objectives
+1. Provide users with a clear understanding of the different phases of SDLC and how they interrelate.
+2. Enable users to evaluate and balance trade-offs between scope, time, cost, and quality.
+3. Demonstrate how early planning anddecision-making impacts the overall progress and outcome of the project.
+4. Allows users to compare the effectiveness of different software development methodologies like Agile, waterfall, Hybrid, etc.
 
 ### Project Scope 
-* Management of one software project at a time
-* Sprint-based development structure
-* Assignment of workers to tasks during each sprint
-* Representation of workers with different skill sets
-* Selection of development methodology, with different constraints and tradeoffs
-* Simulation of SDLC-related variables such as: Quality, Schedule, Budget, Documentation quality, Error tracking maturity, Technical debt
-* Dynamic project events (bugs, requirement changes, refactoring needs) that require player decisions
-* Evaluation of project outcomes based on player decisions across sprints.
+
+1. Single-player simulation​ game focused on individual decision-making and learning.
+2. High-level abstraction of software development projects​, focusing on management decisions rather than actual coding tasks.
+3. One project managed at a time​ to maintain focused gameplay and simplified learning progression.
+4. Sprint-based decision-making where the player makes planning, resource allocation, and risk management-related decisions in iterative cycles.
+5. Performance evaluation based on cost, schedule, scope, quality, and stakeholders' satisfaction metrics.  
 
 ## Roles
 - Project Manager: Krish
