@@ -20,8 +20,77 @@ Welcome to the Software Development Tycoon​'s Wiki Page!
 
 
 ## Project Risks
-<< replace this with a list of any risks that you see to completing the project scope >>
-
+*   **Risk: Scope creep due to expanding SDLC features**
+    
+    *   **Probability:** High
+        
+    *   **Impact:** High
+        
+    *   **Mitigation:** Define a strict MVP focused on one complete gameplay loop and limit SDLC depth to essential mechanics only.
+        
+*   **Risk: Overly complex simulation logic reduces learning clarity**
+    
+    *   **Probability:** Medium
+        
+    *   **Impact:** High
+        
+    *   **Mitigation:** Keep decision rules simple and transparent; provide clear UI feedback showing cause-and-effect for player actions.
+        
+*   **Risk: Poor gameplay balance between methodologies (Agile, Waterfall, Hybrid)**
+    
+    *   **Probability:** Medium
+        
+    *   **Impact:** Medium
+        
+    *   **Mitigation:** Use adjustable configuration values and playtesting to tune probabilities and event frequency.
+        
+*   **Risk: Insufficient time for playtesting and iteration**
+    
+    *   **Probability:** High
+        
+    *   **Impact:** High
+        
+    *   **Mitigation:** Integrate early, conduct frequent internal playtests, and reserve final sprint exclusively for testing and tuning.
+        
+*   **Risk: UI/UX complexity overwhelms users**
+    
+    *   **Probability:** Medium
+        
+    *   **Impact:** Medium
+        
+    *   **Mitigation:** Use a simple dashboard layout and avoid presenting too many metrics at once.
+        
+*   **Risk: Team skill gaps across game design, UI, and backend development**
+    
+    *   **Probability:** Medium
+        
+    *   **Impact:** Medium
+        
+    *   **Mitigation:** Clearly assign ownership of components early and prioritize cross-training on critical systems.
+        
+*   **Risk: Deployment or hosting issues late in the project**
+    
+    *   **Probability:** Low
+        
+    *   **Impact:** High
+        
+    *   **Mitigation:** Deploy an early prototype and maintain a continuous deployment pipeline throughout development.
+        
+*   **Risk: Educational value does not meet instructor expectations**
+    
+    *   **Probability:** Medium
+        
+    *   **Impact:** Medium
+        
+    *   **Mitigation:** Align gameplay outcomes with explicit learning objectives and validate mechanics against SDLC theory.
+        
+*   **Risk: Event system feels repetitive or unfair**
+    
+    *   **Probability:** High
+        
+    *   **Impact:** Medium
+        
+    *   **Mitigation:** Use weighted randomness and cooldowns to ensure variety and prevent event spam.
 ## Assumptions 
 **Single-Player Scope Is Maintained:** The project will remain strictly single-player with no multiplayer, competitive, or collaborative features introduced during development.
 
