@@ -2,14 +2,29 @@
 
 ### Project Overview
 The Software Development Tycoon is a simulation game designed to show software engineering and project management concepts through an interactive decision-making game. The player assumes the role of a software project manager responsible for guiding a software project through a series of development sprints while managing constraints such as time, budget, team workload, and software quality.
+
 Rather than focus on code implementation, this project emphasizes planning, coordination and tradeoff analysis. The system models the Software Development Life Cycle (SDLC) by allowing the player to make decisions related to requirements, design, implementation priorities, testing, documentation, and technical debt.
+
 The simulator provides feedback on the consequences of the decisions made, allowing the user to explore how different strategies and methodologies influence project outcomes. The game is intended to be supplemental to traditional software engineering education by offering a safe, interactive environment for students.
 
 ### Project vision
-<< replace with a description of the vision of the project >>
+The vision of the Software Engineering Tycoon game is to help bridge the gap between software engineering theory and real-world experience. This project aims to make concepts like SDLC phases, Agile practices, workload management and maintenance tradeoffs tangible by placing them in a simulation where decisions have visible and cumulative effects.
+The simulator envisions a learning experience for students where they:
+* Understand how SDLC phases interact
+* Experience the impact of requirement changes, bugs, and resource constraints
+* Learn that quality, documentation, and maintainability are outcomes of consistent decisions.
+
+By placing the player in a managerial role, the game encourages risk assessment and long-term planning, which are essential skills in softwar engineering.
 
 ### Project Scope 
-<< replace with a description of the project scope - this is what will actually be completed this semester >>
+* Management of one software project at a time
+* Sprint-based development structure
+* Assignment of workers to tasks during each sprint
+* Representation of workers with different skill sets
+* Selection of development methodology, with different constraints and tradeoffs
+* Simulation of SDLC-related variables such as: Quality, Schedule, Budget, Documentation quality, Error tracking maturity, Technical debt
+* Dynamic project events (bugs, requirement changes, refactoring needs) that require player decisions
+* Evaluation of project outcomes based on player decisions across sprints.
 
 ## Roles
 - Project Manager: Krish
