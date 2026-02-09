@@ -1,7 +1,9 @@
 # Welcome to the Software Development Tycoon​'s Wiki Page!
 
 ### Project Overview
-<< replace this with a high-level overview of this project >> 
+The Software Development Tycoon is a simulation game designed to show software engineering and project management concepts through an interactive decision-making game. The player assumes the role of a software project manager responsible for guiding a software project through a series of development sprints while managing constraints such as time, budget, team workload, and software quality.
+Rather than focus on code implementation, this project emphasizes planning, coordination and tradeoff analysis. The system models the Software Development Life Cycle (SDLC) by allowing the player to make decisions related to requirements, design, implementation priorities, testing, documentation, and technical debt.
+The simulator provides feedback on the consequences of the decisions made, allowing the user to explore how different strategies and methodologies influence project outcomes. The game is intended to be supplemental to traditional software engineering education by offering a safe, interactive environment for students.
 
 ### Project vision
 << replace with a description of the vision of the project >>
