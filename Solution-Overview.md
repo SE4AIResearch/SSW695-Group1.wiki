@@ -24,7 +24,6 @@ HOSTING APPROACHES:
 
 Web-Based:
 1. No installation required, provides easy classroom and remote access.
-2. Database for storing players' progress and analytics.
 
 Desktop-Based:
 1. Download game binaries.
