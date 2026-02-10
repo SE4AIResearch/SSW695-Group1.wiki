@@ -1,10 +1,7 @@
-1. Software Development Tycoon is a web-based, single-player simulation game that teaches decision-making in SDLC.
-2. Players act as project managers, guiding projects throughout software development.
-3. Focused on strategic decisions and not writing real code.
-4. The decision taken impacts cost, functionality, quality, technical debt, and stakeholders' satisfaction.
-5. Time-based sprints, dynamic events, and risks to simulate real-world challenges.
-6. Demonstrates how decision-making affects overall project outcome.
-7. Safe, experimental learning environment to practice methodologies, resource allocation, and risk management.
+1. Software Development Tycoon is a single-player simulation game that will be available through both web-based and desktop-based deployment, featuring an interactive dashboard style interfacw with sprint-based gameplay focusing on project management decisions rather than actual coding activities.
+2. The web-based version may use a client-server architecture, where a browser-based frontend will provide the user interface and the backend server will have simulation logic, scoring, and data persistence, including the database storing players' progress and analytics. This approach enables easy access to the classroom, centralized updates, scalability, and no installation required.
+3. An optional desktop version will package the same application as downloadable binaries, for eg, executable files for offline use, ensuring accessability in environments with limited internet connectivity while maintaining consistant functionality across platforms.
+
 
 KEY CHARACTERISTICS:
 
