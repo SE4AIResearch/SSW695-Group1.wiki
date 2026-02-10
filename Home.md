@@ -11,11 +11,10 @@
 ### Learning Goals/objectives
 1. Provide users with a clear understanding of the different phases of SDLC and how they interrelate.
 2. Enable users to evaluate and balance trade-offs between scope, time, cost, and quality.
-3. Demonstrate how early planning anddecision-making impacts the overall progress and outcome of the project.
-4. Allows users to compare the effectiveness of different software development methodologies like Agile, waterfall, Hybrid, etc.
+3. Demonstrate how early planning and decision-making impacts the overall progress and outcome of the project.
+4. Allows users to compare the effectiveness of different software development methodologies like Agile, Waterfall, Hybrid, etc.
 
 ### Project Scope 
-
 1. Single-player simulation​ game focused on individual decision-making and learning.
 2. High-level abstraction of software development projects​, focusing on management decisions rather than actual coding tasks.
 3. One project managed at a time​ to maintain focused gameplay and simplified learning progression.
