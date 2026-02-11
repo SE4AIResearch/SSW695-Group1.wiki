@@ -1,5 +1,3 @@
-# Architecture Diagrams
-
 This page documents the solution architecture for *Software Development Tycoon* using the C4 Model.
 The diagrams included on this page follow the Context and Container levels of the C4 standard, providing a clear view of system scope, responsibilities, and interactions.
 
