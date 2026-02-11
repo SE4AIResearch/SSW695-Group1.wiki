@@ -9,7 +9,7 @@
 
 * [Solution Overview](https://github.com/SE4AIResearch/SSW695-Group1/wiki/Solution-Overview)
 * [Technology stack](../wiki/arch-tech-stack)
-* [Architecture Diagrams](../wiki/arch-diagrams)
+* [Architecture Diagrams](https://github.com/SE4AIResearch/SSW695-Group1/wiki/Architecture-Diagrams)
 * [Automation](../wiki/automation)
 
 ### Data
