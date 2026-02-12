@@ -62,7 +62,7 @@ These technologies are expected to be used from the start of the project and for
 
 ### Diagrams and visual modeling
 
-* **Visual Paradigm / Microsoft Visio**
+* **Visual Paradigm / Draw.io**
 
   * Used to create:
 
