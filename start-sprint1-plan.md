@@ -1,3 +1,11 @@
-The main objective of Sprint 1 is to begin designing the user interface (UI) for Software Development Tycoon. The goal is to create initial prototypes that capture what screens the application will have, what information will be displayed, and how the user will interact with the system.
+The primary objective of Sprint 1 was to begin designing and prototyping the user interface (UI) for Software Development Tycoon (SDT). Since SDT is a simulation-based learning tool that allows students and early-career professionals to practice software development and project management decisions, the UI must clearly represent key gameplay elements while supporting the educational goals of the platform.
 
-By starting early with prototypes, I can visualize the user experience (UX), plan navigation between screens, and identify controls that users will need. This will guide development and make later iterations smoother.
+During this sprint, the focus was on visualizing how the player will interact with the system, including:
+
+1. The main screens players will use (e.g., Home Screen, Dashboard, Task Assignment, Event Screens).
+
+2. The information displayed on each screen, such as project progress, team assignments, events, and SDLC-related metrics.
+
+3. The controls and navigation mechanisms that allow players to perform actions, plan sprints, respond to events, and view simulation outcomes.
+
+By creating early UI prototypes, I aimed to provide a clear structure for player interaction, ensure that the simulation flow is understandable, and identify potential UX improvements before implementing the backend logic or game mechanics
