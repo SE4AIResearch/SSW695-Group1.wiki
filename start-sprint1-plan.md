@@ -1,0 +1,3 @@
+The main objective of Sprint 1 is to begin designing the user interface (UI) for Software Development Tycoon. The goal is to create initial prototypes that capture what screens the application will have, what information will be displayed, and how the user will interact with the system.
+
+By starting early with prototypes, I can visualize the user experience (UX), plan navigation between screens, and identify controls that users will need. This will guide development and make later iterations smoother.
