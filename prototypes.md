@@ -1,2 +1,246 @@
- UI Prototype
+# UI Prototype Architecture Overview
+
+This page documents the User Interface (UI) structure for **Software Development Tycoon**.
+
+The UI is designed to:
+
+* Support a clear, decision-driven gameplay loop
+* Reinforce SDLC learning objectives
+* Provide structured navigation between gameplay systems
+* Prevent information overload through modular screen separation
+
 ![Software Development Tycoon](https://github.com/user-attachments/assets/8b3b37d6-c6c9-44c9-a5f1-4ca1922f23d3)
+
+# UI Design Principles
+
+The interface is guided by the following principles:
+
+### 1. Clarity Over Decoration
+
+The UI uses a clean, structured layout that emphasizes information hierarchy over visual complexity.
+
+### 2. Modular Screens
+
+Each major gameplay function is separated into focused screens:
+
+* Project Setup
+* Sprint Allocation
+* Metrics Tracking
+* Kanban Board
+* Event Resolution
+* Team Management
+
+### 3. Cause-and-Effect Visibility
+
+All decisions made by the player affect measurable project metrics:
+
+* Cost
+* Schedule
+* Scope
+* Quality
+* Stakeholder Satisfaction
+* Team Member skills
+* and more!
+
+### 4. Progressive Disclosure
+
+The UI avoids overwhelming the user by:
+
+* Separating high-level dashboards from detailed views
+* Using panels and overlays for specific actions
+* Keeping one primary interaction per screen
+
+---
+
+# Primary UI Flow
+
+The UI is organized into several high-level navigation states.
+
+
+# Main Menu
+
+The entry point of the game.
+
+### Features:
+
+* Start New Game
+* Load Save
+* Tutorial
+* Learning Center
+* Quit to Desktop
+
+---
+
+# Learning Center
+
+The Learning Center supports the educational goals of the project.
+
+### Topics Include:
+
+* SDLC Overview
+* Agile
+* Waterfall
+* Project Constraints (Time/Cost/Scope)
+* Stakeholder Management
+* Sprint Planning Basics
+* Risk Management
+
+Each topic includes:
+
+* Definition
+* Why It Matters
+* How It Affects Gameplay
+
+---
+
+# Project Setup
+
+The Project Setup flow introduces the scenario and defines constraints.
+
+### Components:
+
+* Project Overview (client, budget, deadline, constraints)
+* Methodology Selection (Agile, Waterfall, Hybrid)
+* Sprint Initialization
+
+---
+
+# Central View (Core Gameplay Hub)
+
+The Central View acts as the main gameplay dashboard.
+
+It connects to:
+
+* Worker Details
+* Hiring
+* Upgrades
+* Sprint Allocations
+* Trackable Metrics Panel
+* Kanban Board
+* Random Events
+* Project Completion Summary
+
+---
+
+# Trackable Metrics Panel / Bar
+
+A metrics component that displays:
+
+* Cost
+* Schedule
+* Scope
+* Quality
+* Stakeholder Satisfaction
+
+### Purpose:
+
+* Provides real-time performance feedback
+* Reinforces trade-off learning
+* Visualizes project health
+
+---
+
+# Sprint Allocations
+
+Allows players to allocate resources during each sprint.
+
+### Features:
+
+* Assign team members
+* Allocate workload
+* Manage sprint focus
+* Adjust scope or priorities
+
+---
+
+# Kanban / Sprint Progress View
+
+Represents workflow state visually:
+
+* Backlog
+* In Progress
+* Testing
+* Done
+
+---
+
+# Worker Management System
+
+## Worker Details Panel
+
+Displays:
+
+* Role
+* Skill levels
+* Traits
+* Performance tendencies
+
+## Hiring Screen
+
+Allows player to:
+
+* Compare candidates
+* Evaluate skill trade-offs
+* Expand team capacity
+
+## Upgrades
+
+Provides system-level improvements such as:
+
+* Tool upgrades
+* Automation improvements
+* Productivity boosts
+
+---
+
+# Random Event System UI
+
+Displays dynamic project events such as:
+
+* New bugs discovered
+* Stakeholder change requests
+* Team member absence
+
+Each event requires a decision:
+
+* Accept / Reject
+* Allocate resources
+* Adjust schedule
+
+---
+
+# Pause & Settings
+
+The Pause Menu provides:
+
+* Resume
+* Settings
+* Save
+* Exit
+
+The Settings Screen includes:
+
+* Sound / Music
+* Accessibility
+* System options
+
+---
+
+# Project Completion Summary
+
+Displayed at project end.
+
+Includes:
+
+* Final metrics breakdown
+* Score earned
+* Currency earned
+* Performance summary
+
+This screen reinforces:
+
+* Learning outcomes
+* Decision consequences
+* Reflection on trade-offs
+
+---
