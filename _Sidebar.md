@@ -3,7 +3,7 @@
 * [Project Board](../wiki/projectboard)
 ### Requirements
 * [Epics/Feature/Stories](../wiki/epics-features-stories)
-* [UX Prototypes](../wiki/prototypes)
+* [UX Prototypes](https://github.com/SE4AIResearch/SSW695-Group1/wiki/UI-prototypes)
 
 ### Architecture
 
