@@ -74,11 +74,12 @@ This view focuses on **how the system is built**, rather than who uses it.
 
   * Generates gameplay events such as bugs, requirement changes, and refactoring needs.
   * Introduces uncertainty and realism into sprint execution.
+  * Events are influenced by the players actions and how well they chose workers for their task along with the current state of the project.
 
 * **Persistence Layer**
 
   * Saves and loads game state, project progress, and worker data using local storage.
-
+  * Ensures Save data is read and written in the proper format
 ---
 
 ### Key Interactions
