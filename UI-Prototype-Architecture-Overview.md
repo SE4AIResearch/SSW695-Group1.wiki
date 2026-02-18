@@ -1,5 +1,3 @@
-# UI Prototype Architecture Overview
-
 This page documents the User Interface (UI) structure for **Software Development Tycoon**.
 
 The UI is designed to:
