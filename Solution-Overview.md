@@ -20,6 +20,9 @@ APPLICATION TYPE:
 3. Interactive dashboard style interface with sprint-based gameplay (Kanban board style interface?)
 4. Focus on the software engineering training process rather than coding.
 
+Game Compilement:
+1. Compile the game via Godot
+2. Upload binaries to Github for users to download.
 
 Desktop-Based:
 1. Download game binaries.
