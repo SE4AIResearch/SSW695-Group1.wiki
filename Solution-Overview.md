@@ -20,10 +20,6 @@ APPLICATION TYPE:
 3. Interactive dashboard style interface with sprint-based gameplay (Kanban board style interface?)
 4. Focus on the software engineering training process rather than coding.
 
-HOSTING APPROACHES:
-
-Web-Based:
-1. No installation required, provides easy classroom and remote access.
 
 Desktop-Based:
 1. Download game binaries.
