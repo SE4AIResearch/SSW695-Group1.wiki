@@ -105,7 +105,7 @@ This view answers the question: Who is the system for, and what does it do from 
 ---
 ## Context Diagram:
 
-<img width="280" height="471" alt="Context Diagram" src="https://github.com/user-attachments/assets/99b55251-5a8f-4c33-b7c5-97b7920c34bc" />
+<img width="280" height="472" alt="Context" src="https://github.com/user-attachments/assets/c8380ab7-9bae-4948-a188-7750b9e8248b" />
 
 ## Context Diagram Legend & Description
 
