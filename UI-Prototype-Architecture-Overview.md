@@ -59,6 +59,8 @@ The UI is organized into several high-level navigation states.
 
 The entry point of the game.
 
+<img src="https://github.com/user-attachments/assets/5e0657e2-ad56-4f5b-83a6-a71bec9d5e5d" alt="SDT Main Menu" width="500" />
+
 ### Features:
 
 * Start New Game
@@ -72,6 +74,8 @@ The entry point of the game.
 # Learning Center
 
 The Learning Center supports the educational goals of the project.
+
+<img src="https://github.com/user-attachments/assets/33232af5-8b17-417b-ae3b-fe435bab8665" alt="SDT Learning Center" width="500" />
 
 ### Topics Include:
 
