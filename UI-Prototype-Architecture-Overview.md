@@ -99,6 +99,8 @@ Each topic includes:
 
 The Project Setup flow introduces the scenario and defines constraints.
 
+<img src="https://github.com/user-attachments/assets/a74288eb-5f0d-4c5d-b7f2-2b848e61eda9" alt="SDT Project Setup" width="500" />
+
 ### Components:
 
 * Project Overview (client, budget, deadline, constraints)
@@ -110,6 +112,8 @@ The Project Setup flow introduces the scenario and defines constraints.
 # Central View (Core Gameplay Hub)
 
 The Central View acts as the main gameplay dashboard.
+
+<img src="https://github.com/user-attachments/assets/1c75db81-48c1-466a-8bc1-d6a8a2920867" alt="SDT Central View" width="500" />
 
 It connects to:
 
@@ -133,6 +137,8 @@ A metrics component that displays:
 * Scope
 * Quality
 * Stakeholder Satisfaction
+
+<img src="https://github.com/user-attachments/assets/d30532dc-99de-4305-86aa-762c59a14632" alt="SDT Trackable Metrics" width="500" />
 
 ### Purpose:
 
