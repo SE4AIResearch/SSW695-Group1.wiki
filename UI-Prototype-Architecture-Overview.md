@@ -152,6 +152,8 @@ A metrics component that displays:
 
 Allows players to allocate resources during each sprint.
 
+<img src="https://github.com/user-attachments/assets/011c8325-9a55-48f0-bb9c-2e55dc027a4f" alt="SDT Sprint Allocationsd" width="500" />
+
 ### Features:
 
 * Assign team members
