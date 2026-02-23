@@ -180,6 +180,8 @@ Represents workflow state visually.
 
 # Worker Management System
 
+<img src="https://github.com/user-attachments/assets/35d58123-4fa4-4b33-8262-f06afaa3bd34" alt="SDT Worker Management System" width="1000" />
+
 ## Worker Details Panel
 
 Displays:
@@ -215,6 +217,8 @@ Displays dynamic project events such as:
 * Stakeholder change requests
 * Team member absence
 
+<img src="https://github.com/user-attachments/assets/be6fc439-e223-419a-a80b-c2311b2628f1" alt="SDT Random Event System" width="500" />
+
 Each event requires a decision:
 
 * Accept / Reject
@@ -224,6 +228,8 @@ Each event requires a decision:
 ---
 
 # Pause & Settings
+
+<img src="https://github.com/user-attachments/assets/58d61ad1-3cca-4f75-afa4-521f7b4e0f44" alt="SDT Pause Settings" width="500" />
 
 The Pause Menu provides:
 
@@ -241,6 +247,8 @@ The Settings Screen includes:
 ---
 
 # Project Completion Summary
+
+<img src="https://github.com/user-attachments/assets/92d4760e-32c4-47ad-9ed4-564339d9bedb" alt="SDT Project Completion Summary" width="500" />
 
 Displayed at project end.
 
