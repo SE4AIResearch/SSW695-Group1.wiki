@@ -165,7 +165,11 @@ Allows players to allocate resources during each sprint.
 
 # Kanban / Sprint Progress View
 
-Represents workflow state visually:
+Represents workflow state visually.
+
+<img src="https://github.com/user-attachments/assets/2ac8e712-2baf-4135-9312-f94f0cde888c" alt="SDT Kanban Sprint Progress" width="500" />
+
+### Features:
 
 * Backlog
 * In Progress
