@@ -16,12 +16,12 @@ _**Add Code Review Functionality:**_
 
 _**Create the Main UI Theme:**_
 
-The foundational visual design of the application UI will be established to ensure consistency across screens: 
-• **Buttons** -> Define visual style, color palette, and interaction states to maintain consistent user actions across the interface.
-• **Panels** –> Serve as structured containers for grouping related information and controls in a clean, readable layout. 
-• **Boxes** –> Used to highlight important content such as events, decisions, or metrics, improving visual hierarchy. 
-• **Background** –> Establish an overall theme and tone for the application while ensuring readability and minimal distraction.
-• **Containers** –> Organize UI elements logically to support scalability and ease of future UI expansion.
+The foundational visual design of the application UI will be established to ensure consistency across screens:  
+• **Buttons** -> Define visual style, color palette, and interaction states to maintain consistent user actions across the interface.  
+• **Panels** –> Serve as structured containers for grouping related information and controls in a clean, readable layout.  
+• **Boxes** –> Used to highlight important content such as events, decisions, or metrics, improving visual hierarchy.  
+• **Background** –> Establish an overall theme and tone for the application while ensuring readability and minimal distraction.  
+• **Containers** –> Organize UI elements logically to support scalability and ease of future UI expansion.  
 
 
 
