@@ -1,3 +1,8 @@
+_**Creation of the "Choose a Methodology" UI Screen​:**_
+
+After choosing a project, force the player to choose a methodology to use with the
+project, aswell as the methodology influencing the set project metrics.
+
 _**Expand Methodologies and Projects:**_
 
 So far, three software development methodologies have been identified, with two projects assigned to each. In Sprint 2, the objective is to expand this scope by adding more methodologies and having additional projects to each one, thereby enhancing variety and improving the simulation’s replay value. 
