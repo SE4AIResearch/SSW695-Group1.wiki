@@ -11,13 +11,13 @@ _**Implement Random Event:**_
 
 A random event system will be introduced to simulate real-world project uncertainties. Each event will include an event name, contextual description, a set of decision options for the user, and clearly defined direct impacts on project parameters such as time, cost, quality, or risk.  
 
-_**Update UI Prototype Wiki with Godot Renders:**_
-
-The UI prototype will be updated by integrating rendered scenes created in Godot into the project wiki. Each scene will be accompanied by clear context and descriptions explaining its purpose and how it fits into the overall user flow. 
-
  _**Add Code Review Functionality:**_
 
  A new random event type will be added that allows users to conduct code reviews. In this scenario, a code snippet related to the project is presented, and the user must identify the issue, select the correct explanation from given options, and decide on an appropriate resolution, including assigning the task to a suitable team member. 
+
+_**Update UI Prototype Wiki with Godot Renders:**_
+
+The UI prototype will be updated by integrating rendered scenes created in Godot into the project wiki. Each scene will be accompanied by clear context and descriptions explaining its purpose and how it fits into the overall user flow. 
 
 _**Create the Main UI Theme:**_
 
