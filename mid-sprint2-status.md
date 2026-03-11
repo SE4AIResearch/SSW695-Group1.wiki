@@ -5,7 +5,7 @@ The team has identified two additional methodologies for the project: **V-Model 
 4. Spiral
 5. V-model
 
-1) PROJECT NAME (Agile): **Customer Support Ticketing Tool**
+1) PROJECT NAME (**Agile**): **Customer Support Ticketing Tool**
 
  
     Client: Support Center
@@ -22,7 +22,7 @@ The team has identified two additional methodologies for the project: **V-Model 
      - Visible improvements must ship every sprint
      - Moderate complexity (search, tags, permissions)
 
-2) PROJECT NAME (Agile): **Food Delivery App**
+2) PROJECT NAME (**Agile**): **Food Delivery App**
 
    Client: Startup Team
 
@@ -38,7 +38,7 @@ The team has identified two additional methodologies for the project: **V-Model 
     - Success is measured by metrics (conversion, retention, delivery time)
     - Moderate complexity (maps, notifications, basic payments)
 
-3) PROJECT NAME (Waterfall): **Government Tax Filing Portal** 
+3) PROJECT NAME (**Waterfall**): **Government Tax Filing Portal** 
 
    Client: Government Agency
 
@@ -54,7 +54,7 @@ The team has identified two additional methodologies for the project: **V-Model 
    - Phase gates are strict (requirements → design → test → release)
    - High complexity (identity verification, logging, security)
 
-4) PROJECT NAME(Waterfall): **Medical Device Control Software**
+4) PROJECT NAME(**Waterfall**): **Medical Device Control Software**
 
    Client: Medical Device Manufacturer
 
@@ -70,7 +70,7 @@ The team has identified two additional methodologies for the project: **V-Model 
    - Reliability targets are strict (failures are unacceptable)
    - High complexity (real-time behavior, alarms, testing rigor)
 
-5) PROJECT NAME (Hybrid): **Banking System Upgrade**
+5) PROJECT NAME (**Hybrid**): **Banking System Upgrade**
 
    Client: Bank IT Department
 
@@ -86,7 +86,7 @@ The team has identified two additional methodologies for the project: **V-Model 
     - Controlled rollout required (risk-managed releases)
     - High complexity (security, integrations, reliability)
 
-6) PROJECT NAME (Hybrid): **ERP Rollout** 
+6) PROJECT NAME (**Hybrid**): **ERP Rollout** 
 
    Client: Manufacturing Company
 
@@ -101,3 +101,35 @@ The team has identified two additional methodologies for the project: **V-Model 
    - Dashboards/reports will change as leaders review them
    -  Migration and cutover must be staged (no big-bang chaos) 
    - Moderate–High complexity (integrations, migration, auditability)
+
+7) PROJECT NAME (**V-Model**): **Hospital Appointment Booking System**
+
+    Client: Community Hospital
+
+    Budget: $180,000
+
+    Deadline: 6 Sprints
+
+    Stakeholders: Patients, Reception Staff, Doctors, IT Support
+
+   Primary Constraints:
+   - Requirements must be clearly defined before development starts
+   - Each function, such as booking, canceling, and rescheduling, must have corresponding test cases
+   - Patient information must be handled securely and accurately
+   - Moderate complexity (user accounts, schedules, notifications, data validation)
+
+8) PROJECT Name (**V-Model**): **Supermarket Self-Checkout System**
+
+    Client: Regional Supermarket Chain
+
+    Budget: $250,000
+
+    Deadline: 7 Sprints
+
+    Stakeholders: Customers, Store Managers, Cashiers, Maintenance Team
+
+    Primary Constraints:
+    - System requirements must be fixed early because hardware and software must work together
+    - Every feature must be matched with testing, including barcode scanning, payment, and receipt printing
+    - Errors during checkout directly affect customer experience and store operations
+    - Moderate complexity (device integration, payment handling, transaction accuracy, usability)
