@@ -132,4 +132,36 @@ The team has identified two additional methodologies for the project: **V-Model 
     - System requirements must be fixed early because hardware and software must work together
     - Every feature must be matched with testing, including barcode scanning, payment, and receipt printing
     - Errors during checkout directly affect customer experience and store operations
-    - Moderate complexity (device integration, payment handling, transaction accuracy, usability)
+    - Moderate complexity (device integration, payment handling, transaction accuracy, usability).
+
+9) PROJECT NAME (**Spiral**): **Cybersecurity Threat Detection Platform**
+
+    Client: National Cybersecurity Agency
+
+    Budget: $850,000
+
+    Deadline: 6 Sprints
+
+    Stakeholders: Security Analysts, Network Engineers, Government IT, Compliance Teams
+
+    Primary Constraints:
+    - Constantly evolving threat landscape
+    - High uncertainty in attack detection algorithms.
+    - Continuous risk analysis and security validation are required.
+    - Integration with existing security monitoring systems.
+
+10) PROJECT NAME (**Spiral**): **Smart City Traffic Management Platform**
+
+    Client: City Transportation Department
+
+    Budget: $900,000
+
+    Deadline: 7 Sprints
+
+    Stakeholders: City Officials, Traffic Engineers, Data Scientists, Public Safety Department
+
+    Primary Constraints:
+    - Complex integration with real-time traffic sensors and cameras.
+    - Predictive analytics models require iterative validation.
+    - Risk assessment is required for large-scale deployment.
+    - System must be able to handle high data volume and real-time decisions.
