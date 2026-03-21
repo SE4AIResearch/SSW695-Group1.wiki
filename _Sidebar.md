@@ -29,7 +29,8 @@
 
 #### Sprint 2
 * [Sprint 2 Objectives](../wiki/start-sprint2-plan)
-* [Mid Sprint 2 status](../wiki/mid-sprint2-status)
+* [Mid Sprint 2 status - Part 1](../wiki/mid-sprint2-status)
+* [Mid Sprint 2 status - Part 2](https://github.com/SE4AIResearch/SSW695-Group1/wiki/mid-sprint2-status-continues)
 * [End Sprint 2 status](../wiki/end-sprint2-status)
 
 #### Sprint 3
