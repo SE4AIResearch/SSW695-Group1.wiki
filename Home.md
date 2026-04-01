@@ -22,13 +22,14 @@
 5. Performance evaluation based on cost, schedule, scope, quality, and stakeholders' satisfaction metrics.  
 
 ## Roles
-- Project Manager: Krish
-- Architect / Tech lead: William
-- Developers: William
-- DevOps / Automation: Joris
-- Test Engineer: Joris, Priyanka
-- UX Designer: Joris, Zhuo
-- Requirements Engineer: Priyanka, Krish
+- Project Lead: William: Provides overall leadership and strategic direction for the project.
+- Project Manager: Joris: Leads planning, communications, and overall coordination.
+- Tech Lead / Architect: William: Designs architecture, selects technology stack, ensures scalability.
+- Frontend Developer: William: Implements UI and game logic integration.
+- DevOps / Automation: Joris: Manages deployment, versioning, CI/CD workflows.
+- Test Engineers: Joris, Priyanka: Develop and execute test plans, automate tests.
+- UX Designers: Joris, Zhuo: Create wireframes, prototypes, and user flows.
+- Requirements Engineers: Priyanka, Krish: Capture and validate gameplay and learning requirements.
 
 
 ## Project Risks
