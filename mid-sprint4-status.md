@@ -7,6 +7,6 @@
 2. **Gameplay and Pedagogical Mapping:**
 Added this to establish a clear connection between game mechanics and learning objectives using a “Mechanism → Concept” approach. It begins with a high-level explanation of how the game design supports educational goals, followed by structured mappings of gameplay features to learning outcomes.
 
-3. Learning Center updates:
+3.** Learning Center updates:**
 
-Also introduced interactive buttons along with detailed descriptions for each methodology in the Learning Center. This enhancement improves clarity and usability by allowing users to easily explore and understand each methodology in a more structured and accessible format.
+Introduced interactive buttons along with detailed descriptions for each methodology in the Learning Center. This enhancement improves clarity and usability by allowing users to easily explore and understand each methodology in a more structured and accessible format.
