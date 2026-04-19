@@ -19,7 +19,7 @@ Added this to establish a clear connection between game mechanics and learning o
 
 5. **Project Completion Screen:**
 
-  Implemented a final screen that displays the user’s overall metric performance along with the stakeholder satisfaction score.
+   Implemented a final screen that displays the user’s overall metric performance along with the stakeholder satisfaction score.
    - Created a new scene that is triggered when the sprint and week counts reach their maximum limits, transitioning to a whiteboard-style view.
    - Added the title “Project Complete” at the top of the board using the existing font style.
    - Reused and displayed the metric bars from the PC panel to show front-end, back-end, documentation, and reliability scores.
