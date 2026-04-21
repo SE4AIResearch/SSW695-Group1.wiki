@@ -70,39 +70,8 @@ The team has identified two additional methodologies for the project: **V-Model 
    - Reliability targets are strict (failures are unacceptable)
    - High complexity (real-time behavior, alarms, testing rigor)
 
-5) PROJECT NAME (**Hybrid**): **Banking System Upgrade**
 
-   Client: Bank IT Department
-
-   Budget: $650,000
-
-   Deadline: 8 Sprints
-
-   Stakeholders: Security/Compliance, Core Systems Team, Mobile Product, Support
-
-   Primary Constraints:
-    - Core transaction + audit logic must be stable, gated, and documented
-    - Mobile UI/workflows will iterate after usability tests
-    - Controlled rollout required (risk-managed releases)
-    - High complexity (security, integrations, reliability)
-
-6) PROJECT NAME (**Hybrid**): **ERP Rollout** 
-
-   Client: Manufacturing Company
-
-   Budget: $520,000
-
-   Deadline: 9 Sprints
-
-   Stakeholders: Finance, Warehouse, Purchasing, Sales, IT, Vendor
-
-   Primary Constraints:
-   - Core workflows must be defined early (data dictionary, permissions)
-   - Dashboards/reports will change as leaders review them
-   -  Migration and cutover must be staged (no big-bang chaos) 
-   - Moderate–High complexity (integrations, migration, auditability)
-
-7) PROJECT NAME (**V-Model**): **Hospital Appointment Booking System**
+5) PROJECT NAME (**V-Model**): **Hospital Appointment Booking System**
 
     Client: Community Hospital
 
@@ -118,7 +87,7 @@ The team has identified two additional methodologies for the project: **V-Model 
    - Patient information must be handled securely and accurately
    - Moderate complexity (user accounts, schedules, notifications, data validation)
 
-8) PROJECT Name (**V-Model**): **Supermarket Self-Checkout System**
+6) PROJECT Name (**V-Model**): **Supermarket Self-Checkout System**
 
     Client: Regional Supermarket Chain
 
@@ -134,7 +103,7 @@ The team has identified two additional methodologies for the project: **V-Model 
     - Errors during checkout directly affect customer experience and store operations
     - Moderate complexity (device integration, payment handling, transaction accuracy, usability).
 
-9) PROJECT NAME (**Spiral**): **Cybersecurity Threat Detection Platform**
+7) PROJECT NAME (**Spiral**): **Cybersecurity Threat Detection Platform**
 
     Client: National Cybersecurity Agency
 
@@ -150,7 +119,7 @@ The team has identified two additional methodologies for the project: **V-Model 
     - Continuous risk analysis and security validation are required.
     - Integration with existing security monitoring systems.
 
-10) PROJECT NAME (**Spiral**): **Smart City Traffic Management Platform**
+8) PROJECT NAME (**Spiral**): **Smart City Traffic Management Platform**
 
     Client: City Transportation Department
 
